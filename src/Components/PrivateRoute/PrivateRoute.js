@@ -5,7 +5,7 @@ import { DestinationContext } from '../../App';
 
 const PrivateRoute = ({ children, ...rest}) => {
     
-    const [loggedInUser, setLoggedInUser] = useContext(DestinationContext);
+    const [loggedInUser] = useContext(DestinationContext);
 
 
     return (

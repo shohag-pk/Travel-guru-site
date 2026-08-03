@@ -1,11 +1,8 @@
-import React, { useContext } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { DestinationContext } from '../../App';
 import Logo from "../../images/Logo.png";
 
 const Navber = (props) => {
-    const [destination, serDestination] = useContext(DestinationContext);
-
     return (
         <div
       className="d-flex align-items-center justify-content-between pt-5"

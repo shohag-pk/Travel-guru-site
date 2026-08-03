@@ -20,7 +20,7 @@ function Login() {
     })
 
     initializeLoginFramework();
-    const [loggedInUser, setLoggedInUser] = useContext(DestinationContext);
+    const [, setLoggedInUser] = useContext(DestinationContext);
     const history = useHistory();
     const location = useLocation();
     let { from } = location.state || { from: { pathname: "/" } };
