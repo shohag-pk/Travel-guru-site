@@ -3,7 +3,7 @@ import "./SingleDestinationPlace.css";
 import { DestinationContext } from "../../App";
 
 const SingleDestinationPlace = (props) => {
-  const [destination, setDestination] = useContext(DestinationContext);
+  const [, setDestination] = useContext(DestinationContext);
 
   const { name, image } = props.destination;
 
